@@ -6,13 +6,12 @@ A single-page HTML edition ships with the game (`mod_docs/Mod_Documentation.html
 
 ## Chapters
 
-1. [Getting started and mod.json](01-入门与清单-en)
-2. [Language packs and data mods](02-语言与数据Mod-en)
-3. [Script mods and ModBridge](03-脚本Mod与Bridge-en)
-4. [Gameplay hooks (gameplay_hook)](04-玩法钩子-en)
-5. [World snapshots and industry interfaces](05-世界快照与产业-en)
-6. [Visual cosmetics interfaces (cosmetic-only mods and DLC)](06-视觉装饰接口-en)
-7. [DLC authoring and licensing](07-DLC制作-en)
-8. [Multiplayer sync and C# extensions](08-联机与CSharp-en)
-9. [Debug console and Workshop publishing](09-调试与发布-en)
-10. [Known architectural limits](10-已知限制-en)
+1. [Getting started and mod.json](01-Getting-Started-en)
+2. [Language packs and data mods](02-Language-and-Data-Mods-en)
+3. [Script mods and ModBridge](03-Script-Mods-and-ModBridge-en)
+4. [Gameplay hooks (gameplay_hook)](04-Gameplay-Hooks-en)
+5. [World snapshots and industry interfaces](05-World-Snapshots-and-Industry-en)
+6. [Visual cosmetics interfaces (cosmetic-only mods and DLC)](06-Visual-Cosmetics-en)
+7. [Multiplayer sync and C# extensions](07-Multiplayer-and-CSharp-en)
+8. [Debug console and Workshop publishing](08-Debug-and-Workshop-en)
+9. [Known architectural limits](09-Known-Limits-en)
